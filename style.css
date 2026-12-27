@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8f7fc;
+    color: #252238;
+}
+
+header {
+    background: #ffffff;
+    padding: 20px 8%;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #7655d8;
+    font-size: 27px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #7655d8;
+}
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #eee9ff, #fdfaff);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tag {
+    color: #7655d8;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #7655d8;
+}
+
+.hero h2,
+.hero h3 {
+    font-size: 23px;
+    margin-bottom: 20px;
+    color: #625b75;
+}
+
+.hero-content > p:not(.tag) {
+    line-height: 1.8;
+    font-size: 17px;
+    max-width: 650px;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #7655d8;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #5837b6;
+    transform: translateY(-3px);
+}
+
+.btn.secondary {
+    background: white;
+    color: #7655d8;
+    border: 2px solid #7655d8;
+}
+
+.about {
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: #7655d8;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Resume Page */
+.resume {
+    padding: 50px 8%;
+    background: #f8f7fc;
+}
+
+.resume > h1 {
+    text-align: center;
+    color: #7655d8;
+    margin-bottom: 30px;
+    font-size: 36px;
+}
+
+.resume-card {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    line-height: 1.8;
+}
+
+.resume-card h2 {
+    color: #7655d8;
+}
+
+.resume-card h3 {
+    color: #7655d8;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.resume-card hr {
+    margin: 20px 0;
+    border: 1px solid #eee;
+}
+
+.resume-card ul {
+    padding-left: 25px;
+}
+
+.resume-card table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.resume-card th,
+.resume-card td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.resume-card th {
+    background: #7655d8;
+    color: white;
+}
+
+.resume-card button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #7655d8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+footer {
+    background: #252238;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        gap: 18px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero {
+        padding: 55px 7%;
+    }
+}
+
+@media print {
+    header, footer, .resume-card button {
+        display: none;
+    }
+
+    .resume {
+        padding: 0;
+    }
+
+    .resume-card {
+        box-shadow: none;
+    }
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-data | Aishwarya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Aishwarya.</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html" class="active">Bio-data</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="resume">
+    <h1>My Bio-data</h1>
+
+    <div class="resume-card">
+        <h2>Personal Information</h2>
+
+        <p><b>Name:</b> Aishwarya</p>
+        <p><b>USN:</b> 4JK24CS007</p>
+        <p><b>Branch:</b> Computer Science Engineering</p>
+        <p><b>Semester:</b> 5th Semester</p>
+        <p><b>College:</b> A.J. Institute of Engineering and Technology</p>
+        <p><b>Location:</b> Mangaluru, Karnataka</p>
+
+        <h3>Educational Details</h3>
+        <table>
+            <tr>
+                <th>Course</th>
+                <th>Institution</th>
+            </tr>
+            <tr>
+                <td>Bachelor of Engineering</td>
+                <td>A.J. Institute of Engineering and Technology</td>
+            </tr>
+        </table>
+
+        <h3>Hobbies and Interests</h3>
+        <ul>
+            <li>Learning new technologies</li>
+            <li>Reading</li>
+            <li>Listening to music</li>
+            <li>Exploring creative ideas</li>
+        </ul>
+
+        <h3>Contact Me</h3>
+
+        <form id="contactForm">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5"
+                placeholder="Write your message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p id="formMessage"></p>
+
+    </div>
+</section>
+
+<footer>
+    <p>&copy; <span id="year">2026</span> Aishwarya | Bio-data Website</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
